@@ -1,0 +1,68 @@
+/* Accordion custom styles */
+.accordion {
+  border-radius: 0.75rem;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid rgba(100, 116, 139, 0.16);
+  box-shadow: 0 16px 48px rgba(15, 23, 42, 0.08);
+}
+
+.accordion-item {
+  border: none;
+  border-bottom: 1px solid rgba(100, 116, 139, 0.12);
+}
+
+.accordion-item:last-child {
+  border-bottom: none;
+}
+
+.accordion-button {
+  background: #f8fafc;
+  color: #0f172a;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  padding: 1rem 1.25rem;
+  border: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.accordion-button:not(.collapsed) {
+  background: linear-gradient(90deg, #2563eb 0%, #1d4ed8 100%);
+  color: #ffffff;
+}
+
+.accordion-button:hover,
+.accordion-button:focus {
+  background-color: #e2e8f0;
+  color: #0f172a;
+}
+
+.accordion-button:not(.collapsed):hover,
+.accordion-button:not(.collapsed):focus {
+  background: linear-gradient(90deg, #1d4ed8 0%, #2563eb 100%);
+  color: #ffffff;
+}
+
+.accordion-body {
+  background: #ffffff;
+  color: #334155;
+  padding: 1.25rem 1.25rem 1.5rem;
+  border-top: 1px solid rgba(100, 116, 139, 0.08);
+}
+
+.accordion-body code {
+  background: rgba(15, 23, 42, 0.04);
+  color: #0f172a;
+  padding: 0.2rem 0.4rem;
+  border-radius: 0.35rem;
+}
+
+@media (max-width: 767px) {
+  .accordion-button {
+    padding: 0.9rem 1rem;
+  }
+
+  .accordion-body {
+    padding: 1rem 1rem 1.2rem;
+  }
+}

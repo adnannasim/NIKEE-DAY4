@@ -1,0 +1,17 @@
+.about-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.about-container p {
+  max-width: 900px;
+  width: 100%;
+  text-align: center;
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #0f172a;
+}
